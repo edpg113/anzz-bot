@@ -1,0 +1,101 @@
+2025-06-20 19:18:53,125 - Application is stopping. This might take a moment.
+2025-06-20 19:18:53,125 - Application.stop() complete
+2025-06-20 19:18:59,047 - Application started
+2025-06-20 19:19:07,745 - User Anzz (1365292086) menggunakan /chord dengan teks: misal
+2025-06-20 19:19:10,086 - Error terjadi karena ('title', 'chord')
+Traceback (most recent call last):
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_application.py", line 1298, in process_update
+    await coroutine
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Coding\BOT DC\RafdevBot\bot.py", line 262, in chord
+    await update.message.reply_text(data["title", "chord"])
+                                    ~~~~^^^^^^^^^^^^^^^^^^
+KeyError: ('title', 'chord')
+2025-06-20 19:21:28,307 - Application is stopping. This might take a moment.
+2025-06-20 19:21:28,309 - Application.stop() complete
+2025-06-20 19:21:33,657 - Application started
+2025-06-20 19:21:43,675 - User Anzz (1365292086) menggunakan /chord dengan teks: misal - yovie and nuno
+2025-06-20 19:21:45,364 - Error saat menghubungi DeepSeek: 500
+2025-06-20 19:22:27,773 - User Anzz (1365292086) menggunakan /chord dengan teks: tak lagi sama - noah
+2025-06-20 20:09:02,741 - User Anzz (1365292086) menggunakan /chatgpt dengan teks: bagaimana caranya membuat kirim email menggunakan python
+2025-06-20 20:20:42,573 - User Anzz (1365292086) menggunakan /chatgpt dengan teks: cara install module smtplib
+2025-06-20 20:23:13,281 - User Anzz (1365292086) menggunakan /chatgpt dengan teks: mengapa terjadi error seperti berikut : ModuleNotFoundError: No module named 'email.mime'; 'email' is not a package
+2025-06-20 20:31:11,849 - User Anzz (1365292086) menggunakan /chatgpt dengan teks: disaat mencoba program tadi terdapat erro usename and password not accepted, mengapa bisa terjadi ?
+2025-06-20 20:41:45,204 - Application is stopping. This might take a moment.
+2025-06-20 20:41:45,204 - Application.stop() complete
+2025-06-20 20:41:52,182 - Application started
+2025-06-20 20:42:01,157 - User Anzz (1365292086) menggunakan /start
+2025-06-20 20:42:07,186 - User Anzz (1365292086) menggunakan /help
+2025-06-20 20:42:13,933 - User Anzz (1365292086) menggunakan /chord
+2025-06-20 20:42:52,593 - User Anzz (1365292086) menggunakan /chord dengan teks: masih hatiku
+2025-06-20 20:42:55,249 - Error terjadi karena Message is too long
+Traceback (most recent call last):
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_application.py", line 1298, in process_update
+    await coroutine
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Coding\BOT DC\RafdevBot\bot.py", line 262, in chord
+    await update.message.reply_text(result)
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_message.py", line 1775, in reply_text
+    return await self.get_bot().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 2977, in send_message
+    return await super().send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 1091, in send_message
+    return await self._send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 618, in _send_message
+    result = await super()._send_message(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 803, in _send_message
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\request\_baserequest.py", line 353, in _request_wrapper
+    raise BadRequest(message)
+telegram.error.BadRequest: Message is too long
+2025-06-20 20:43:35,055 - User Anzz (1365292086) menggunakan /chord dengan teks: cintanya aku
+2025-06-20 21:05:32,512 - Application is stopping. This might take a moment.
+2025-06-20 21:05:32,512 - Application.stop() complete
+2025-06-20 21:07:05,742 - Application started
+2025-06-20 21:07:21,647 - Application is stopping. This might take a moment.
+2025-06-20 21:07:21,647 - Application.stop() complete
+2025-06-20 21:07:44,582 - Application started
+2025-06-20 21:07:52,993 - User Anzz (1365292086) menggunakan /help
+2025-06-20 21:07:58,222 - User Anzz (1365292086) menggunakan /start
+2025-06-20 21:08:07,010 - User Anzz (1365292086) menggunakan /help
+2025-06-20 21:08:31,634 - User Anzz (1365292086) menggunakan /tiktok
+2025-06-20 21:08:34,880 - User Anzz (1365292086) menggunakan /instagram
+2025-06-20 21:08:37,939 - User Anzz (1365292086) menggunakan /youtube
+2025-06-20 21:08:42,155 - User Anzz (1365292086) menggunakan /ai_image
+2025-06-20 21:32:11,233 - Application is stopping. This might take a moment.
+2025-06-20 21:32:11,233 - Application.stop() complete
+2025-08-04 13:58:25,293 - Application started
+2025-08-04 14:00:06,898 - User Anzz (1365292086) menggunakan /ytmusic dengan link: https://music.youtube.com/watch?v=PXY6pCCDLpg&si=orvVxGYLS3brUJZc
+2025-08-04 14:13:00,424 - Error terjadi karena httpx.ConnectError: All connection attempts failed
+NoneType: None
+2025-08-04 14:13:00,425 - An error was raised and an uncaught error was raised while handling the error with an error_handler.
+Traceback (most recent call last):
+  File "C:\Users\Asus\AppData\Local\Programs\Python\Python312\Lib\site-packages\telegram\ext\_application.py", line 1878, in process_error
+    await callback(update, context)
+  File "D:\Coding\BOT DC\RafdevBot\bot.py", line 271, in error_handler
+    await update.message.reply_text("Terjadi kesalahan. Silakan coba lagi nanti.")
+          ^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'message'
+2025-08-04 14:25:54,080 - Application is stopping. This might take a moment.
+2025-08-04 14:25:54,096 - Application.stop() complete
